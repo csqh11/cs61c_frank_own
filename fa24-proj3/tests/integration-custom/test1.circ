@@ -171,7 +171,7 @@
       <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(1630,980)" name="Constant">
-      <a name="value" val="0x7"/>
+      <a name="value" val="0x8"/>
       <a name="width" val="16"/>
     </comp>
     <comp lib="0" loc="(1750,970)" name="Pin">
@@ -315,7 +315,7 @@
       <a name="addrWidth" val="14"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 14 32
-200293 400313 62f3b3 62e3b3 406283b3
+200293 300313 629463 282b3 230313 228293
 </a>
       <a name="dataWidth" val="32"/>
     </comp>

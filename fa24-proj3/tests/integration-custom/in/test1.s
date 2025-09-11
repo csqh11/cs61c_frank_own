@@ -1,5 +1,6 @@
 li t0 , 2
-li t1 , 4
-and t2 , t0 , t1
-or t2 , t0 , t1 
-sub t2 , t0 , t1
+li t1 , 3
+bne t0 , t1 , 8
+add t0 , t0 , x0
+addi t1 , t1 , 2
+addi t0 , t0 , 2

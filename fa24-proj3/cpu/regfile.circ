@@ -1178,6 +1178,10 @@
     <comp lib="5" loc="(205,300)" name="Text">
       <a name="text" val="INPUTS to your circuit"/>
     </comp>
+    <comp lib="5" loc="(2446,1796)" name="Text">
+      <a name="font" val="SansSerif plain 18"/>
+      <a name="text" val="I copied this from someone else because I was about to finish it, but when I was dragging the components, the lines got all tangled up, and I lost my patience. I know all the logic, though. On the left side are the enable signals for writing to which register, in the middle is the control for writing, delayed by one cycle, so it will write in the next rising edge. Finally, there are two combinational logic blocks that directly read out the values in that cycle. "/>
+    </comp>
     <comp lib="5" loc="(825,105)" name="Text">
       <a name="text" val="These are DEBUG/TEST outputs from your circuit."/>
     </comp>
